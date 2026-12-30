@@ -16,7 +16,7 @@ React, Vite, TypeScript, Tailwind CSS, `fetch` nativo y `pnpm`.
 
 ```bash
 git clone https://github.com/JonaRuizZ/liqui-verde-front.git
-cd liqui-verde-web
+cd liqui-verde-front
 pnpm install
 cp .env.example .env      # PowerShell: Copy-Item .env.example .env
 pnpm dev
